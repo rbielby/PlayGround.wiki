@@ -1,0 +1,1 @@
+You can add a custom sidebar
