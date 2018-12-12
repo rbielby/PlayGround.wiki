@@ -1,1 +1,1 @@
-[Java Statics](./lessonPlans/javaStatics)
+[Java Statics](javaStatics)
