@@ -1,3 +1,3 @@
 Welcome to the PlayGround wiki!
 
-[This is a subfolder](lessonPlans/)
+[This is a subfolder](lessonPlans/aLessonPlan)
